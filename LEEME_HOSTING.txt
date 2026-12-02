@@ -1,0 +1,20 @@
+GRADUACIÓN 2026 — FRATELLI DELLA VITA
+
+ARCHIVOS LISTOS PARA HOSTING
+- index.html: portada conservada sin cambios en esta revisión, con botón ABRIR INVITACIÓN.
+- invitacion.html: primera pantalla con solamente el escudo mediano y fondo oscuro. Deslizar hacia abajo muestra la invitación, ceremonia, mapa, graduados, galería y cierre.
+- escudo-graduacion-2026-transparente.png: escudo con transparencia.
+- fotos/foto01.jpg hasta foto24.jpg: 24 imágenes locales que usa la galería y la portada.
+- audio/musica.mp3: pista instrumental ambiental incluida en el paquete. No se proporcionó un MP3 comercial u otra canción original, por lo que no se presume que sea la música solicitada anteriormente.
+
+INSTALACIÓN
+1. Extraer TODO el ZIP en public_html o la carpeta raíz del dominio.
+2. Conservar las carpetas fotos/ y audio/ y sus nombres.
+3. Ingresar a la dirección del sitio: abre index.html y el botón ABRIR INVITACIÓN abre invitacion.html.
+4. En invitacion.html, deslizar hacia abajo para avanzar de la pantalla del escudo al evento.
+5. La reproducción de música debe iniciarse desde el botón, según las restricciones de cada navegador.
+6. Las tipografías se obtienen de Google Fonts y requieren conexión a Internet.
+
+AVISOS
+- Verificar la autorización para publicar imágenes de estudiantes.
+- El ZIP incorpora 24 fotos y 1 pista de audio ambiental disponibles en los recursos del proyecto; no incluye otras canciones que no fueron aportadas.
